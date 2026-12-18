@@ -1,0 +1,309 @@
+{
+  "network": "mainnet",
+  "tx": {
+    "Account": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+    "Destination": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+    "EmitDetails": {
+      "EmitBurden": "1",
+      "EmitCallback": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+      "EmitGeneration": 1,
+      "EmitHookHash": "41BDD78F681E9570ABC5247B5701443165C5695A59EDF2945112F60E49F0B454",
+      "EmitNonce": "FAD590A23995544D693242A87C177D11DE280ADEA1F9EE6D87CCFE00AC54E1BD",
+      "EmitParentTxnID": "88B0507B94D0EB6168340F08F6D41DA720C762D7E242D6B63A35C7F4B80D199E"
+    },
+    "Fee": "257168",
+    "FirstLedgerSequence": 27247822,
+    "Flags": 2147483648,
+    "HookParameters": [
+      {
+        "HookParameter": {
+          "HookParameterName": "434D44",
+          "HookParameterValue": "52424F524E"
+        }
+      },
+      {
+        "HookParameter": {
+          "HookParameterName": "41444452",
+          "HookParameterValue": "45997E2DA66473F073A542146D82C384CEABE096"
+        }
+      },
+      {
+        "HookParameter": {
+          "HookParameterName": "42524C",
+          "HookParameterValue": "2D1398DC"
+        }
+      }
+    ],
+    "LastLedgerSequence": 27247826,
+    "Sequence": 0,
+    "SigningPubKey": "000000000000000000000000000000000000000000000000000000000000000000",
+    "TransactionType": "Invoke",
+    "ctid": "C19FC4CE00115359",
+    "date": 847985872,
+    "hash": "13563CF30F0B7B20ADDD796E2631EF2BC06C8CE28148237C7359DA144668BDA2",
+    "inLedger": 27247822,
+    "ledger_index": 27247822,
+    "meta": {
+      "AffectedNodes": [
+        {
+          "DeletedNode": {
+            "FinalFields": {
+              "EmittedTxn": {
+                "Account": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+                "Destination": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+                "EmitDetails": {
+                  "EmitBurden": "1",
+                  "EmitCallback": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+                  "EmitGeneration": 1,
+                  "EmitHookHash": "41BDD78F681E9570ABC5247B5701443165C5695A59EDF2945112F60E49F0B454",
+                  "EmitNonce": "FAD590A23995544D693242A87C177D11DE280ADEA1F9EE6D87CCFE00AC54E1BD",
+                  "EmitParentTxnID": "88B0507B94D0EB6168340F08F6D41DA720C762D7E242D6B63A35C7F4B80D199E"
+                },
+                "Fee": "257168",
+                "FirstLedgerSequence": 27247822,
+                "Flags": 2147483648,
+                "HookParameters": [
+                  {
+                    "HookParameter": {
+                      "HookParameterName": "434D44",
+                      "HookParameterValue": "52424F524E"
+                    }
+                  },
+                  {
+                    "HookParameter": {
+                      "HookParameterName": "41444452",
+                      "HookParameterValue": "45997E2DA66473F073A542146D82C384CEABE096"
+                    }
+                  },
+                  {
+                    "HookParameter": {
+                      "HookParameterName": "42524C",
+                      "HookParameterValue": "2D1398DC"
+                    }
+                  }
+                ],
+                "LastLedgerSequence": 27247826,
+                "Sequence": 0,
+                "SigningPubKey": "000000000000000000000000000000000000000000000000000000000000000000",
+                "TransactionType": "Invoke"
+              },
+              "Flags": 0,
+              "OwnerNode": "0"
+            },
+            "LedgerEntryType": "EmittedTxn",
+            "LedgerIndex": "2A51703BCF88A87420830FC5AE28ED25E4A92C8D53A7102697D108B9632CCC54"
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+              "AccountIndex": "3343b",
+              "Balance": "180591320353",
+              "Cron": "F7B645436187CC613290F8631A130FBDB771729CB2550806D39D5CAC5B4F7E99",
+              "Domain": "6F64696E73657965732E696F",
+              "Flags": 42991616,
+              "HookNamespaces": [
+                "6691371A7C9EF8FAEC827FEA73FDA53E5A92DBB7FA42352B470595883D6A8744",
+                "092CDA390B47416151199357C71B71D07DBC1FC70A57399D2C91FE246691112C"
+              ],
+              "HookStateCount": 209,
+              "OwnerCount": 510,
+              "RegularKey": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+              "RewardAccumulator": "1929940a53",
+              "RewardLgrFirst": 26648191,
+              "RewardLgrLast": 27247822,
+              "RewardTime": 845757991,
+              "Sequence": 836973128,
+              "TouchCount": "2fae"
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "A01B9FD56B26442455F9A514DCF9BF98E5903CEF8254873FBAB4176D66B21D83",
+            "PreviousFields": {
+              "Balance": "180591577521",
+              "TouchCount": "2fad"
+            },
+            "PreviousTxnID": "0A2FB77BAE29890A46137FCB8E13071E7EA70C99013F6A6A5321A458D9E96938",
+            "PreviousTxnLgrSeq": 27247822
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+              "AccountIndex": "3318c",
+              "Balance": "22218355038",
+              "Flags": 1082130432,
+              "HookNamespaces": [
+                "B4BAE2E4B562E5BA9CAC764EC393CFBD61F4468D4B553FA538489A001CD4A367",
+                "344273669F1DD5813CBB3BB508BCE812D13037EEC3E6B17885545DE7ABBA2159",
+                "3AF7D2C6B7D187C4596CD708EBD1B1EDDDA0BC7A45DA823F2835FE66E97CA11E",
+                "AA91EDDF4CC7F84F4C5B4A4C0675DDA174C95955657BF296B17374CBD391813B",
+                "442C2B9265C055109E7797E4E05A9D477A3187D505E6DE9EDAAA0CCAE7D09ED6",
+                "A881F87CAAABEEE7AA02AB319C7D201DD28C686F0826E89D333E18C4F8538184"
+              ],
+              "HookStateCount": 19913,
+              "OwnerCount": 19922,
+              "Sequence": 835676643,
+              "TouchCount": "ac66"
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "ABB90CD97A6CCB8FA1530D4C6E8B16B5499F65DFDC2C168F2C691717BD927A44",
+            "PreviousFields": {
+              "TouchCount": "ac65"
+            },
+            "PreviousTxnID": "88B0507B94D0EB6168340F08F6D41DA720C762D7E242D6B63A35C7F4B80D199E",
+            "PreviousTxnLgrSeq": 27247821
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 4,
+              "RootIndex": "B4DE823055D00BC12CD78FE1AAF74EE6062195B2629F49A25915A39C64BE1900"
+            },
+            "LedgerEntryType": "DirectoryNode",
+            "LedgerIndex": "B4DE823055D00BC12CD78FE1AAF74EE6062195B2629F49A25915A39C64BE1900",
+            "PreviousTxnID": "0A2FB77BAE29890A46137FCB8E13071E7EA70C99013F6A6A5321A458D9E96938",
+            "PreviousTxnLgrSeq": 27247822
+          }
+        }
+      ],
+      "HookExecutions": [
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 0,
+            "HookHash": "44846117895F22CFD4D16A8B5A833FCE07CE82DC8AAF9AAD86DBF4A28855549A",
+            "HookInstructionCount": "ddd",
+            "HookResult": 3,
+            "HookReturnCode": "30b",
+            "HookReturnString": "7372323A2052424F524E2073637265656E65642E00",
+            "HookStateChangeCount": 4
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 1,
+            "HookHash": "799FDEE19649874AB6AE8FD049B34666AE6466CD1DB237F973D6EF2C53434B37",
+            "HookInstructionCount": "d6",
+            "HookResult": 3,
+            "HookReturnCode": "9e",
+            "HookReturnString": "72653A20706173732E00",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 2,
+            "HookHash": "195AB7155CA88FB0269DE8006670DBD49EA95E277783B43524DB972086DBAA11",
+            "HookInstructionCount": "227",
+            "HookResult": 3,
+            "HookReturnCode": "c6",
+            "HookReturnString": "65733A207061737300",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 3,
+            "HookHash": "7D8F8E7873E50250DE7AE3BE6C7ED262B2A9C8A861F6480597755D7BC1A9A07B",
+            "HookInstructionCount": "f8",
+            "HookResult": 3,
+            "HookReturnCode": "101",
+            "HookReturnString": "726D3A20696E766F6B65206E6F74206F7572733B20706173732E00",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 4,
+            "HookHash": "73C7E7362EA77B38E02DCA6A05251DFA54677B2C0CD8D8427E0DD0767F4305B6",
+            "HookInstructionCount": "c0",
+            "HookResult": 3,
+            "HookReturnCode": "18e",
+            "HookReturnString": "726D3A20696E766F6B65206E6F74206F7572733B20706173732E00",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 5,
+            "HookHash": "F97E174C048E4BF0F3C8F015875717153FA0A32FF763124F2B7FE670CD65C071",
+            "HookInstructionCount": "6b",
+            "HookResult": 3,
+            "HookReturnCode": "33",
+            "HookReturnString": "74703A207061737300",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 6,
+            "HookHash": "1B275AEA570D73DDF5732EBF0FF646692F7E90E2DF236A7F16682D164CE5A691",
+            "HookInstructionCount": "848",
+            "HookResult": 3,
+            "HookReturnCode": "9a",
+            "HookReturnString": "676F763A20706173732E00",
+            "HookStateChangeCount": 1
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 2,
+            "HookAccount": "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 7,
+            "HookHash": "41BDD78F681E9570ABC5247B5701443165C5695A59EDF2945112F60E49F0B454",
+            "HookInstructionCount": "42",
+            "HookResult": 3,
+            "HookReturnCode": "13c",
+            "HookReturnString": "",
+            "HookStateChangeCount": 0
+          }
+        }
+      ],
+      "TransactionIndex": 17,
+      "TransactionResult": "tesSUCCESS"
+    },
+    "validated": true,
+    "status": "success"
+  },
+  "chains": {
+    "rodinGM9xiKq7rDDnLPyieREkqGJ6zKyb": [
+      "44846117895F22CFD4D16A8B5A833FCE07CE82DC8AAF9AAD86DBF4A28855549A",
+      "799FDEE19649874AB6AE8FD049B34666AE6466CD1DB237F973D6EF2C53434B37",
+      "195AB7155CA88FB0269DE8006670DBD49EA95E277783B43524DB972086DBAA11",
+      "7D8F8E7873E50250DE7AE3BE6C7ED262B2A9C8A861F6480597755D7BC1A9A07B",
+      "73C7E7362EA77B38E02DCA6A05251DFA54677B2C0CD8D8427E0DD0767F4305B6",
+      "F97E174C048E4BF0F3C8F015875717153FA0A32FF763124F2B7FE670CD65C071",
+      "1B275AEA570D73DDF5732EBF0FF646692F7E90E2DF236A7F16682D164CE5A691"
+    ],
+    "rRLPRi86xXjq8QmuvcpUfN6dg3etmCNHT": [
+      "834741D6864C005D03AA82CCA6ECABA133B9016688E71A02E4A443707367A0E3",
+      "41BDD78F681E9570ABC5247B5701443165C5695A59EDF2945112F60E49F0B454",
+      "1C199BB015C5A6A7F6E477F1D4CE10731179F660F67C277BDE6A0A1CD89D66ED",
+      "9412F4761288A46A9FE963E8BD9B459F267B2629217FAAFCFFA71C3EB7717828"
+    ]
+  }
+}

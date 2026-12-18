@@ -1,0 +1,246 @@
+{
+  "network": "testnet",
+  "tx": {
+    "Account": "rp3J4hKXxzw8pYu8AiJmecJkPvzRkcyuiT",
+    "Amount": "111000000",
+    "DeliverMax": "111000000",
+    "Destination": "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU",
+    "Fee": "46521",
+    "HookParameters": [
+      {
+        "HookParameter": {
+          "HookParameterName": "4944",
+          "HookParameterValue": "00000000000000C2"
+        }
+      }
+    ],
+    "LastLedgerSequence": 15015499,
+    "NetworkID": 21338,
+    "Sequence": 842301833,
+    "SigningPubKey": "03B70FA4F62991D09803F4B15FD0EB41FC8450948E24A2207717D99B0CFFACA972",
+    "TransactionType": "Payment",
+    "TxnSignature": "3045022100FE12B0B67CE6CF4F4AB80B03A72002D0B040B32EA8757F1E63EE63536785A25902203AB18E4FF3ABA39AF92C0684CC3D0F211E3F1FA76558AA3C888F524FFEFB70B5",
+    "ctid": "C0E51E390004535A",
+    "date": 850876381,
+    "hash": "E14EA13957286E524859ABC35AC3815D8B7D6F95F8E485470C044B62165E410F",
+    "inLedger": 15015481,
+    "ledger_index": 15015481,
+    "meta": {
+      "AffectedNodes": [
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 0,
+              "HookStateData": "0000000006D9D860",
+              "HookStateKey": "00000000000000C250414D545F00000000000000000000000000000000000000",
+              "OwnerNode": "0"
+            },
+            "LedgerEntryType": "HookState",
+            "LedgerIndex": "51F948D35E38F27172A60ACCC3786B351C55DA7A662139CC41918DB35661C826",
+            "PreviousFields": {
+              "HookStateData": "00000000003F2BE0"
+            },
+            "PreviousTxnID": "4F1C319C20F3FCA259A3A21C2102388758180878F0825804C33A956337C0EE84",
+            "PreviousTxnLgrSeq": 15014298
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 0,
+              "HookStateData": "000000001D0E9558",
+              "HookStateKey": "44414F5F4C4F434B454400000000000000000000000000000000000000000000",
+              "OwnerNode": "0"
+            },
+            "LedgerEntryType": "HookState",
+            "LedgerIndex": "6B4A6926E5663C3B0DABDAD2B6634C1FDC7204AB4F78C3BAD26A0E99F9DF97E2",
+            "PreviousFields": {
+              "HookStateData": "000000001673E8D8"
+            },
+            "PreviousTxnID": "DA420B7F81749DC457241A865B0A07401D1A89F53AFAF6F342F8DC6F4DCF3E3B",
+            "PreviousTxnLgrSeq": 15014385
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU",
+              "AccountIndex": "e78b",
+              "Balance": "2998281072",
+              "Flags": 1107296256,
+              "HookNamespaces": [
+                "0000000000000000000000000000000000000000000000000000000000000000",
+                "5257440000000000000000000000000000000000000000000000000000000000",
+                "5052503030000000000000000000000000000000000000000000000000000000",
+                "5052503031000000000000000000000000000000000000000000000000000000",
+                "5052503032000000000000000000000000000000000000000000000000000000",
+                "5052503033000000000000000000000000000000000000000000000000000000"
+              ],
+              "HookStateCount": 91,
+              "OwnerCount": 101,
+              "Sequence": 850821472,
+              "TouchCount": "20"
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "9A4DD11E9C7C1292CE87555722010BE87ECA161A29061CC7BA86E169D5067222",
+            "PreviousFields": {
+              "Balance": "2887281072",
+              "HookStateCount": 90,
+              "OwnerCount": 100,
+              "TouchCount": "1f"
+            },
+            "PreviousTxnID": "DA420B7F81749DC457241A865B0A07401D1A89F53AFAF6F342F8DC6F4DCF3E3B",
+            "PreviousTxnLgrSeq": 15014385
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 0,
+              "HookStateData": "000000001D0E9558",
+              "HookStateKey": "44414F5F544F54414C0000000000000000000000000000000000000000000000",
+              "OwnerNode": "0"
+            },
+            "LedgerEntryType": "HookState",
+            "LedgerIndex": "9E27E18F4C7222D9591D658AD295AEEC3FA5A1BE0C3260F21831178B9525AF18",
+            "PreviousFields": {
+              "HookStateData": "000000001673E8D8"
+            },
+            "PreviousTxnID": "DA420B7F81749DC457241A865B0A07401D1A89F53AFAF6F342F8DC6F4DCF3E3B",
+            "PreviousTxnLgrSeq": 15014385
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 0,
+              "Owner": "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU",
+              "RootIndex": "D8D0CD80C99E7C82B5E3B25A74E4E1862B0B3FAB9F6C8FC3453673C24B80488E"
+            },
+            "LedgerEntryType": "DirectoryNode",
+            "LedgerIndex": "D8D0CD80C99E7C82B5E3B25A74E4E1862B0B3FAB9F6C8FC3453673C24B80488E",
+            "PreviousTxnID": "05FFA235AD8E9A0330F3B1ABBE7DB33D77B01ADB9B3E6973CF7D8D5557A87EBA",
+            "PreviousTxnLgrSeq": 15014051
+          }
+        },
+        {
+          "CreatedNode": {
+            "LedgerEntryType": "HookState",
+            "LedgerIndex": "D8F7F68F3DCF1E7595AE618E24D469C95C1C963D3FDB4B19B42B94EAF15C0950",
+            "NewFields": {
+              "HookStateData": "00000000069AAC80",
+              "HookStateKey": "00000000000000C2530C59880E1CB500A32DEF5E0BF0746A696CB8D7E2000000"
+            }
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Flags": 0,
+              "HookStateData": "529DF32B4E93AC4582F29EF14AD9632D0CD02CA30C59880E1CB500A32DEF5E0BF0746A696CB8D7E2",
+              "HookStateKey": "00000000000000C2504944583000000000000000000000000000000000000000",
+              "OwnerNode": "0"
+            },
+            "LedgerEntryType": "HookState",
+            "LedgerIndex": "DE4F1C922B763365218F5F2D4ACE2ED6DE988479D4AAF25407A06FF2AAB080B2",
+            "PreviousFields": {
+              "HookStateData": "529DF32B4E93AC4582F29EF14AD9632D0CD02CA3"
+            },
+            "PreviousTxnID": "05FFA235AD8E9A0330F3B1ABBE7DB33D77B01ADB9B3E6973CF7D8D5557A87EBA",
+            "PreviousTxnLgrSeq": 15014051
+          }
+        },
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rp3J4hKXxzw8pYu8AiJmecJkPvzRkcyuiT",
+              "AccountIndex": "5b82",
+              "Balance": "746045285",
+              "Domain": "6D796B6579676F2E696F",
+              "Flags": 1073741824,
+              "HookNamespaces": [
+                "0000000000000000000000000000000000000000000000000000000000000000"
+              ],
+              "HookStateCount": 1,
+              "OwnerCount": 6,
+              "Sequence": 842301834,
+              "TouchCount": "12"
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "FA7421DAF104C31ABE04BE4BDB1F9D1909DEED5C19ADE1B7F462A5E375876502",
+            "PreviousFields": {
+              "Balance": "857091806",
+              "Sequence": 842301833,
+              "TouchCount": "11"
+            },
+            "PreviousTxnID": "A558C52AC37FC9AC26D1BCDEF4763C1F9D553DC15CB7DC88FB9D9FC6C7DE010A",
+            "PreviousTxnLgrSeq": 15008234
+          }
+        }
+      ],
+      "HookExecutions": [
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rp3J4hKXxzw8pYu8AiJmecJkPvzRkcyuiT",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 0,
+            "HookHash": "6786DE24C37FFCDEED643CED581793D4E47BC54FA0D796D35FEA0CBF1338C19B",
+            "HookInstructionCount": "2b9",
+            "HookResult": 3,
+            "HookReturnCode": "98",
+            "HookReturnString": "4E4654203A3A204F7574676F696E67206F722073656C66205061796D656E742E20416363657074696E672E00",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 1,
+            "HookHash": "64DFE475B400164F2C8827BB42DAC360B93C905CD0034C2C69EA72F1549FBB96",
+            "HookInstructionCount": "15c",
+            "HookResult": 3,
+            "HookReturnCode": "58",
+            "HookReturnString": "526F7574656420746F2050726F706F7365",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 2,
+            "HookHash": "90B202B896F75E42E90532D923E7A3A494D88CF276A8EAA82272F6EA437FCA27",
+            "HookInstructionCount": "a71",
+            "HookResult": 3,
+            "HookReturnCode": "c2",
+            "HookReturnString": "46756E64696E6720616464656420746F2070726F706F73616C",
+            "HookStateChangeCount": 14
+          }
+        }
+      ],
+      "TransactionIndex": 4,
+      "TransactionResult": "tesSUCCESS",
+      "delivered_amount": "111000000"
+    },
+    "status": "success",
+    "validated": true
+  },
+  "chains": {
+    "rp3J4hKXxzw8pYu8AiJmecJkPvzRkcyuiT": [
+      "6786DE24C37FFCDEED643CED581793D4E47BC54FA0D796D35FEA0CBF1338C19B"
+    ],
+    "rUbLUsCWkqXQ2RzthuFMCYJtGAwwEE9aDU": [
+      "64DFE475B400164F2C8827BB42DAC360B93C905CD0034C2C69EA72F1549FBB96",
+      "B226FA2F1F8DF6D9EAB0D6EED63537B1E10089402AC88D9D74B0C9EFD5CDD180",
+      "90B202B896F75E42E90532D923E7A3A494D88CF276A8EAA82272F6EA437FCA27",
+      "077976031C80A8C913D58CE1B0D620623CF5FA5C7E11E293EE06E93C1EC82E0D",
+      "E6111FCEBE27DBC3ABF75EC32E228D00490B10A43CCF3463A6DE613C75C07FBF",
+      "99206CD2FE140E8F2DEEC93B810D26750F6BA413411E979590E159DEBF2D0DA9",
+      "CE1CD28DF5DC938245FCB56517C748398645FEB5865F813A9721333305FE4C3A"
+    ]
+  }
+}

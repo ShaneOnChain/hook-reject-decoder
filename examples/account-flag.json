@@ -1,0 +1,105 @@
+{
+  "network": "testnet",
+  "tx": {
+    "Account": "rBQzqdZtFjVz3ewsdw1p3euBpvGahEDXh4",
+    "Destination": "rDYQVRphNxHHtgMMFYvCaTHytsL7LBuBgF",
+    "Fee": "92571",
+    "Flags": 0,
+    "HookParameters": [
+      {
+        "HookParameter": {
+          "HookParameterName": "414354",
+          "HookParameterValue": "5355424D4954"
+        }
+      },
+      {
+        "HookParameter": {
+          "HookParameterName": "4944",
+          "HookParameterValue": "000000000000148D"
+        }
+      }
+    ],
+    "LastLedgerSequence": 14982193,
+    "NetworkID": 21338,
+    "Sequence": 850775141,
+    "SigningPubKey": "03A34788F3D081BF9C5A08F60DC8AB2314EDF9D922A9C45A21BBEB2CBABAE5342C",
+    "TransactionType": "Invoke",
+    "TxnSignature": "3045022100BB2CB72CEAE5328C3F725E117691B11B19837338491A313F1E47AB0E98804829022010E620532303E651B09293B20E9857A27D5BEABC4E7A2C5536C58B0346422C60",
+    "ctid": "C0E49C1E0005535A",
+    "date": 850775870,
+    "hash": "7E8ED66927CB8C3B046286937FFDD0275BF3F240A06F9D036D81B912915CC295",
+    "inLedger": 14982174,
+    "ledger_index": 14982174,
+    "meta": {
+      "AffectedNodes": [
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rBQzqdZtFjVz3ewsdw1p3euBpvGahEDXh4",
+              "AccountIndex": "e5f2",
+              "Balance": "999907419",
+              "Flags": 16777216,
+              "OwnerCount": 0,
+              "Sequence": 850775142,
+              "TouchCount": "2"
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "3CF9845F75D52EA736DE64E06D9C354E026C922ABCF032336678C89D7FD3C3B2",
+            "PreviousFields": {
+              "Balance": "999999990",
+              "Sequence": 850775141,
+              "TouchCount": "1"
+            },
+            "PreviousTxnID": "7D90C3D07F2669B640E61906577C320D1CD0B0A49938808A5F76A59EA6559791",
+            "PreviousTxnLgrSeq": 14982173
+          }
+        }
+      ],
+      "HookExecutions": [
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rDYQVRphNxHHtgMMFYvCaTHytsL7LBuBgF",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 0,
+            "HookHash": "64DFE475B400164F2C8827BB42DAC360B93C905CD0034C2C69EA72F1549FBB96",
+            "HookInstructionCount": "1a1",
+            "HookResult": 3,
+            "HookReturnCode": "8a",
+            "HookReturnString": "526F7574656420746F20566F7465",
+            "HookStateChangeCount": 0
+          }
+        },
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rDYQVRphNxHHtgMMFYvCaTHytsL7LBuBgF",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 1,
+            "HookHash": "077976031C80A8C913D58CE1B0D620623CF5FA5C7E11E293EE06E93C1EC82E0D",
+            "HookInstructionCount": "5b0",
+            "HookResult": 2,
+            "HookReturnCode": "90",
+            "HookReturnString": "4163636F756E7420686173204465706F73697441757468207365742E205061796F757420776F756C64206661696C",
+            "HookStateChangeCount": 6
+          }
+        }
+      ],
+      "TransactionIndex": 5,
+      "TransactionResult": "tecHOOK_REJECTED"
+    },
+    "status": "success",
+    "validated": true
+  },
+  "chains": {
+    "rDYQVRphNxHHtgMMFYvCaTHytsL7LBuBgF": [
+      "64DFE475B400164F2C8827BB42DAC360B93C905CD0034C2C69EA72F1549FBB96",
+      "B226FA2F1F8DF6D9EAB0D6EED63537B1E10089402AC88D9D74B0C9EFD5CDD180",
+      "90B202B896F75E42E90532D923E7A3A494D88CF276A8EAA82272F6EA437FCA27",
+      "077976031C80A8C913D58CE1B0D620623CF5FA5C7E11E293EE06E93C1EC82E0D",
+      "E6111FCEBE27DBC3ABF75EC32E228D00490B10A43CCF3463A6DE613C75C07FBF",
+      "99206CD2FE140E8F2DEEC93B810D26750F6BA413411E979590E159DEBF2D0DA9",
+      "CE1CD28DF5DC938245FCB56517C748398645FEB5865F813A9721333305FE4C3A"
+    ]
+  }
+}

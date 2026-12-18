@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hook Reject Decoder</title>
+  <meta name="description" content="Paste a Xahau transaction hash to see which Hook rejected it, what it said, and what to change.">
+  <!-- The page may talk to two public Xahau nodes and to nothing else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://xahau.network https://xahau-test.net; base-uri 'none'; form-action 'self'">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hook Reject Decoder">
+  <meta property="og:description" content="Which Hook rejected a Xahau transaction, what it said, and what to change.">
+  <meta property="og:image" content="https://shaneonchain.github.io/hook-reject-decoder/web/card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="web/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="web/icon.png">
+  <link rel="preload" href="web/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="web/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="web/style.css">
+  <script type="module" src="web/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="web/icon.svg" alt="" width="28" height="28">Hook Reject Decoder</a>
+    <a href="https://github.com/ShaneOnChain/hook-reject-decoder">GitHub</a>
+  </header>
+
+  <main>
+    <section class="ask">
+      <div class="intro">
+        <h1>Which Hook said no?</h1>
+        <p>Paste a Xahau transaction hash. You get the Hook that rejected it, what it said, and what to change.</p>
+      </div>
+      <form action="./">
+        <label for="tx">Transaction hash or explorer link</label>
+        <input id="tx" name="tx" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" required>
+        <button>Decode</button>
+      </form>
+      <div id="problem" role="alert"></div>
+      <noscript>This page needs JavaScript to ask the ledger about a transaction.</noscript>
+    </section>
+
+    <p class="label" id="example-label" hidden>Example, from XahauDAO's test runs</p>
+    <article id="report"></article>
+
+    <section class="more">
+      <h2>Real transactions to try</h2>
+      <ul id="examples"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Words in this typeface are ours. <span class="ledger">Anything in this one is ledger data.</span></p>
+    <p>Reads the public nodes xahau.network and xahau-test.net. No wallet, no keys, no login. Free to use under the MIT license.</p>
+  </footer>
+</body>
+</html>

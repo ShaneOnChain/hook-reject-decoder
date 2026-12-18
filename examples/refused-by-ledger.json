@@ -1,0 +1,88 @@
+{
+  "network": "mainnet",
+  "tx": {
+    "Account": "rQaYrBw5eLLVrztov429ECTDTLJgmhsVWd",
+    "Amount": "1",
+    "DeliverMax": "1",
+    "Destination": "rmv53yu8Wid6kj6AC6NvmiwSXNxRa8vTH",
+    "Fee": "12523",
+    "HookParameters": [
+      {
+        "HookParameter": {
+          "HookParameterName": "4556520100000000000000000000000000000000000000000000000000000002",
+          "HookParameterValue": "65766E486F7374557064617465526567"
+        }
+      },
+      {
+        "HookParameter": {
+          "HookParameterName": "4556520100000000000000000000000000000000000000000000000000000003",
+          "HookParameterValue": "0000000000000000000000000000000000000000000000000000000000000000000000350C009019000060AF04000900000000000000000000000000000000000000000000000000000000000000000000080100000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    ],
+    "LastLedgerSequence": 3197213,
+    "Memos": [],
+    "NetworkID": 21337,
+    "Sequence": 760426763,
+    "SigningPubKey": "02555AEEDE20D24B889B953BDFA623C42AB2D81F4E2F53EF67436144939BE0A5EE",
+    "TransactionType": "Payment",
+    "TxnSignature": "3045022100D7AE4B84F0A2683B0708656EBA9092B9BF93891B3AE1BFAF0B8BA7B3B53CBEC602201ABE61ED14A513405990DBC666D9EB208AAFB07A0FD6D8A5E510992230866436",
+    "ctid": "C030C90100105359",
+    "date": 761851122,
+    "hash": "200F326FF50AA099FF773B49C90A583A0F17FA30FD4EC77EAB9CD6182C434DF5",
+    "inLedger": 3197185,
+    "ledger_index": 3197185,
+    "meta": {
+      "AffectedNodes": [
+        {
+          "ModifiedNode": {
+            "FinalFields": {
+              "Account": "rQaYrBw5eLLVrztov429ECTDTLJgmhsVWd",
+              "AccountIndex": "d97b",
+              "Balance": "1993152",
+              "Domain": "657231302E323574682E78797A",
+              "Flags": 1073741824,
+              "MessageKey": "02555AEEDE20D24B889B953BDFA623C42AB2D81F4E2F53EF67436144939BE0A5EE",
+              "OwnerCount": 12,
+              "Sequence": 760426764
+            },
+            "LedgerEntryType": "AccountRoot",
+            "LedgerIndex": "BC2EE36D64651C29263A8431CDDAA43F12952EB262E72A5799B2CBB7E7D7F949",
+            "PreviousFields": {
+              "Balance": "2005675",
+              "Sequence": 760426763
+            }
+          }
+        }
+      ],
+      "HookExecutions": [
+        {
+          "HookExecution": {
+            "Flags": 1,
+            "HookAccount": "rmv53yu8Wid6kj6AC6NvmiwSXNxRa8vTH",
+            "HookEmitCount": 0,
+            "HookExecutionIndex": 0,
+            "HookHash": "FB7159503D2F6572B539B65994028B1E945871A5BCC7BB2ECDF63CE34ECB2945",
+            "HookInstructionCount": "661",
+            "HookResult": 3,
+            "HookReturnCode": "22d",
+            "HookReturnString": "2E2F7372632F72656769737472792E6300",
+            "HookStateChangeCount": 13
+          }
+        }
+      ],
+      "TransactionIndex": 16,
+      "TransactionResult": "tecUNFUNDED_PAYMENT"
+    },
+    "validated": true,
+    "status": "success"
+  },
+  "chains": {
+    "rmv53yu8Wid6kj6AC6NvmiwSXNxRa8vTH": [
+      "FB7159503D2F6572B539B65994028B1E945871A5BCC7BB2ECDF63CE34ECB2945",
+      null,
+      null,
+      null
+    ]
+  }
+}

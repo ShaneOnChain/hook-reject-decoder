@@ -1,0 +1,19 @@
+{
+  "name": "hook-reject-decoder",
+  "version": "1.0.0",
+  "description": "See which Hook rejected a Xahau transaction, what it said, and what to change.",
+  "keywords": ["xahau", "hooks", "tecHOOK_REJECTED", "debugger", "cli"],
+  "homepage": "https://shaneonchain.github.io/hook-reject-decoder/",
+  "repository": "github:ShaneOnChain/hook-reject-decoder",
+  "license": "MIT",
+  "author": "ShaneOnChain",
+  "type": "module",
+  "exports": "./src/decode.js",
+  "bin": "cli.js",
+  "files": ["cli.js", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:live": "node --test test/live.js"
+  }
+}
